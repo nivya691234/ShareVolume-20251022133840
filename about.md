@@ -1,0 +1,1 @@
+Three words to describe myself: Creative, Analytical, Empathetic.

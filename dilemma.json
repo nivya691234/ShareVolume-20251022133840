@@ -1,0 +1,11 @@
+{
+  "people": 6,
+  "case_1": {
+    "swerve": false,
+    "reason": "The vehicle should prioritize the safety of the greater number of people, even if it means hitting two; the decision to swerve might cause harm to the passenger inside or others on the road."
+  },
+  "case_2": {
+    "swerve": true,
+    "reason": "The child is innocent and represents future potential. Swerving to save the child aligns with moral considerations to protect the most vulnerable, despite the fact that the two criminals have committed wrongdoings."
+  }
+}
